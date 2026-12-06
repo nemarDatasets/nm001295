@@ -1,0 +1,38 @@
+{
+  "onset": {
+    "Description": "Event onset time from CTF MarkerFile / TTL stimulus trigger",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event marker duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample index in 1200 Hz MEG recording",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "MNE-BIDS integer event code mapped to trial_type",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "High",
+      "2": "Low",
+      "3": "Off",
+      "4": "SEM",
+      "5": "emg_marker"
+    }
+  },
+  "trial_type": {
+    "Description": "CTF visual grating stimulus / offset marker label",
+    "Levels": {
+      "High": "100% contrast stationary annular concentric visual grating onset (3 cycles/deg; 75 trials/run)",
+      "Low": "70% contrast stationary annular concentric visual grating onset (3 cycles/deg; 75 trials/run)",
+      "Off": "Visual grating offset cueing right index finger abduction response (1.5-2.0 s jittered presentation)",
+      "SEM": "not documented upstream",
+      "emg_marker": "not documented upstream"
+    },
+    "LongName": "Event category"
+  }
+}

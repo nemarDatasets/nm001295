@@ -1,0 +1,16 @@
+{
+  "sex": {
+    "Description": "Participant biological sex (inclusion criteria required healthy adult males aged 18-45)",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "condition_order": {
+    "Description": "Single-blind crossover session order from PMP_LabBook_REDACTED.tab",
+    "Levels": {
+      "PMP_first": "Perampanel session first, placebo session second",
+      "PLA_first": "Placebo session first, perampanel session second"
+    }
+  }
+}

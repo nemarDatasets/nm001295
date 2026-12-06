@@ -1,0 +1,35 @@
+{
+  "Name": "Perampanel Visual Gamma (Muthukumaraswamy et al., 2016)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Suresh D. Muthukumaraswamy",
+    "Bethany C. Routley",
+    "Wouter Droog",
+    "Krish D. Singh",
+    "Khalid Hamandi"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Twenty male volunteers participated in the experiment after giving informed consent, with all procedures approved by the UK National Research Ethics Service (South East Wales)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2016.03.004",
+    "https://doi.org/10.1177/0269881117736915"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/7HCESJ",
+      "DOI": "10.7910/DVN/7HCESJ"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

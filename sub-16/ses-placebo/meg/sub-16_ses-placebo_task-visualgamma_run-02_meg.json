@@ -1,0 +1,29 @@
+{
+  "TaskName": "Visual Grating Gamma Induction",
+  "Manufacturer": "CTF",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 3
+    }
+  },
+  "RecordingDuration": 780.8241666666667,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 271,
+  "MEGREFChannelCount": 29,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 8,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 2,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Stationary annular concentric grating (3 cycles/deg, 100% and 70% contrast) with right index finger abduction response; placebo, 2 hours post-dose (Vis2) (Muthukumaraswamy et al., 2016).",
+  "ManufacturersModelName": "CTF-275",
+  "InstitutionName": "Cardiff University Brain Research Imaging Centre (CUBRIC), Cardiff University, UK"
+}
