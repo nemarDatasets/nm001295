@@ -1,2 +1,2 @@
-1.0.0 2026-12-06
+1.0.0 2026-12-11
   - Initial BIDS-MEG FIF conversion (header-anonymized from CTF .ds.tar.gz, 20 participants, 80 runs) from Harvard Dataverse 10.7910/DVN/7HCESJ.
