@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Perampanel Visual Gamma (Muthukumaraswamy et al., 2016)",
+  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 20 healthy adult male volunteers in a single-blind, placebo-controlled crossover study of 6 mg oral perampanel, an AMPA receptor antagonist. Participants viewed stationary concentric visual gratings at two contrast levels and responded with right index finger abduction. Recordings were made before and 2 hours after dosing on perampanel and placebo days. The data are converted to BIDS-MEG, with continuous signals and trigger events preserved.",
+  "methods_description": "MEG was recorded with a 275-channel CTF radial gradiometer system at 1200 Hz (0-300 Hz bandpass) at CUBRIC, Cardiff University. Stimuli were stationary annular concentric gratings (3 cycles/deg) at 100% and 70% contrast, 75 trials each. Each participant completed pre-dose and 2-hour post-dose runs on perampanel and placebo days, separated by a washout of at least 14 days.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Suresh D. Muthukumaraswamy": {},
     "Bethany C. Routley": {},
@@ -8,6 +13,28 @@
     "Krish D. Singh": {},
     "Khalid Hamandi": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "perampanel"
+    },
+    {
+      "term": "gamma oscillations"
+    },
+    {
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+    },
+    {
+      "term": "AMPA receptor"
+    },
+    {
+      "term": "pharmaco-MEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/7HCESJ",
@@ -35,14 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Perampanel Visual Gamma (Muthukumaraswamy et al., 2016)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "87.13 GB (81 files)"
   ],
@@ -53,34 +77,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 20 healthy adult male volunteers in a single-blind, placebo-controlled crossover study of 6 mg oral perampanel, an AMPA receptor antagonist. Participants viewed stationary concentric visual gratings at two contrast levels and responded with right index finger abduction, with pre-dose and 2-hour post-dose runs on perampanel and placebo days. The data are converted to BIDS-MEG from a Harvard Dataverse deposit and support study of AMPA receptor contributions to visual cortical gamma oscillations.",
-  "methods_description": "MEG was recorded with a 275-channel CTF radial gradiometer system at 1200 Hz (0-300 Hz bandpass, synthetic 3rd-order gradiometers) at CUBRIC, Cardiff University. Participants viewed stationary annular concentric gratings (3 cycles/deg, 100% and 70% contrast, 75 trials each) and responded with right index finger abduction. Perampanel and placebo sessions were separated by at least 14 days, with a pre-dose run and a run 2 hours post-dose in each session.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "perampanel"
-    },
-    {
-      "term": "AMPA receptor"
-    },
-    {
-      "term": "visual gamma oscillations"
-    },
-    {
-      "term": "pharmaco-MEG"
-    },
-    {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
-    }
-  ],
-  "source_hash": "8592198b612997982b6be5304df31c8947743963029b0aed36905dda9012f303"
+  "source_hash": "c45adb05d436c765f9d6793a26b20275c428ed9d040ec42c164c2479ceb39427"
 }
