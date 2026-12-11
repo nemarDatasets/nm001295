@@ -1,5 +1,5 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-UPPT002	TRIG	V	0.0	600.0	Trigger	1200.0	good	n/a
+UPPT002	TRIG	n/a	0.0	600.0	Trigger	1200.0	good	n/a
 SCLK01-177	MISC	V	0.0	600.0	Miscellaneous	1200.0	good	n/a
 BG1-3305	MEGREFMAG	T	0.0	600.0	Magnetometer Reference	1200.0	good	n/a
 BG2-3305	MEGREFMAG	T	0.0	600.0	Magnetometer Reference	1200.0	good	n/a
