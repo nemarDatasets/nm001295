@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perampanel Visual Gamma (Muthukumaraswamy et al., 2016)",
-  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 20 healthy adult male volunteers in a single-blind, placebo-controlled crossover study of 6 mg oral perampanel, an AMPA receptor antagonist. Participants viewed stationary concentric visual gratings at two contrast levels and responded with right index finger abduction. Recordings were made before and 2 hours after dosing on perampanel and placebo days. The data are converted to BIDS-MEG, with continuous signals and trigger events preserved.",
-  "methods_description": "MEG was recorded with a 275-channel CTF radial gradiometer system at 1200 Hz (0-300 Hz bandpass) at CUBRIC, Cardiff University. Stimuli were stationary annular concentric gratings (3 cycles/deg) at 100% and 70% contrast, 75 trials each. Each participant completed pre-dose and 2-hour post-dose runs on perampanel and placebo days, separated by a washout of at least 14 days.",
+  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 20 healthy adult male volunteers in a single-blind, placebo-controlled crossover study of 6 mg oral perampanel, an AMPA receptor antagonist. Participants viewed stationary concentric visual gratings at two contrast levels, with pre-dose and 2-hour post-dose runs on perampanel and placebo days. The data were converted to BIDS-MEG .fif format and support investigation of AMPA receptor contributions to visual cortex gamma-band activity.",
+  "methods_description": "MEG was recorded with a 275-channel CTF radial gradiometer system at 1200 Hz (0-300 Hz bandpass) at CUBRIC, Cardiff University. Stimuli were stationary annular concentric gratings (3 cycles/deg, 100% and 70% contrast, 75 trials each) with right index finger abduction responses. Perampanel and placebo sessions were separated by a minimum 14-day washout.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,5 +77,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "c45adb05d436c765f9d6793a26b20275c428ed9d040ec42c164c2479ceb39427"
+  "source_hash": "5011cbcfa2a5fe6f9b53c92ec64af6e61a7f45df4236db6bdbfb0299533f9c8c"
 }
