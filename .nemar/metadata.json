@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perampanel Visual Gamma (Muthukumaraswamy et al., 2016)",
-  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 20 healthy adult male volunteers in a single-blind, placebo-controlled crossover study of 6 mg oral perampanel, an AMPA receptor antagonist. Participants viewed stationary concentric visual gratings at two contrast levels before and two hours after dosing. The data are converted to BIDS-MEG and are suited to studying pharmacological modulation of visual cortex gamma oscillations.",
-  "methods_description": "MEG was recorded with a 275-channel CTF radial gradiometer system at 1200 Hz (0-300 Hz bandpass) at CUBRIC, Cardiff University. Participants viewed stationary annular concentric gratings (3 cycles/deg; 100% and 70% contrast; 75 trials each) and responded with right index finger abduction. Perampanel and placebo sessions were separated by at least 14 days, with pre-dose and 2-hour post-dose runs in each session.",
+  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 20 healthy adult male volunteers in a single-blind, placebo-controlled crossover pharmaco-MEG study of 6 mg oral perampanel, an AMPA receptor antagonist. Participants viewed stationary concentric visual gratings at two contrast levels, with recordings before and two hours after dosing in perampanel and placebo sessions. The dataset is converted to BIDS-MEG format and contains continuous sensor data and trigger events.",
+  "methods_description": "MEG was recorded with a 275-channel CTF radial gradiometer system at 1200 Hz (0-300 Hz bandpass) at CUBRIC, Cardiff University. Participants viewed annular concentric gratings (3 cycles/deg, 100% and 70% contrast, 75 trials each) and responded with right index finger abduction. Perampanel and placebo days were separated by at least 14 days, with pre-dose and 2-hour post-dose runs on each day.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,27 +15,27 @@
   },
   "keywords": [
     {
+      "term": "MEG"
+    },
+    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "MEG"
-    },
-    {
-      "term": "gamma oscillations"
-    },
-    {
       "term": "perampanel"
     },
     {
-      "term": "AMPA receptor"
+      "term": "AMPA receptor antagonist"
     },
     {
-      "term": "visual cortex"
+      "term": "visual gamma oscillations"
     },
     {
       "term": "pharmaco-MEG"
+    },
+    {
+      "term": "visual cortex"
     }
   ],
   "related_identifiers": [
